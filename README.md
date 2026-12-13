@@ -1,6 +1,5 @@
 ﻿## NETFLIX Clone using HTML CSS & Bootstrap 5 | Web Development Tutorial - netflix-clone
 
-### YouTube tutorial link - [NETFLIX Clone using HTML CSS & Bootstrap 5 |)
 
 <img src="Netflix Clone Img.jpg" alt="Netflix Clone" />
 
